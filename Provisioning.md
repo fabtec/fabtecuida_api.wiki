@@ -53,6 +53,8 @@ dokku postgres:link fabtecuida_api_db fabtecuida_api
 dokku postgres:info fabtecuida_api_db
 dokku apps:list
 
+# deploy api from local
+
 # set admin user
 dokku run fabtecuida_api python manage.py migrate
 dokku run fabtecuida_api python manage.py createsuperuser --email admin --username admin
